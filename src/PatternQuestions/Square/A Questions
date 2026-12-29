@@ -1,0 +1,217 @@
+1. Solid Number Square
+1 1 1 1
+1 1 1 1
+1 1 1 1
+1 1 1 1
+for(int i=1;i<=4;i++){
+    for(int j=1;j<=4;j++){
+        System.out.print("1 ");
+    }
+    System.out.println();
+}
+**************************************************************************
+2. Row Number Square
+1 1 1 1
+2 2 2 2
+3 3 3 3
+4 4 4 4
+for(int i=1;i<=4;i++){
+    for(int j=1;j<=4;j++){
+        System.out.print(i+" ");
+    }
+    System.out.println();
+}
+**************************************************************************
+3. Column Number Square
+1 2 3 4
+1 2 3 4
+1 2 3 4
+1 2 3 4
+for(int i=1;i<=4;i++){
+    for(int j=1;j<=4;j++){
+        System.out.print(j+" ");
+    }
+    System.out.println();
+}
+**************************************************************************
+4. Increasing Numbers
+1 2 3
+4 5 6
+7 8 9
+int num=1;
+
+for(int i=1;i<=3;i++){
+    for(int j=1;j<=3;j++){
+        System.out.print(num+" ");
+        num++;
+    }
+    System.out.println();
+}
+**************************************************************************
+5. Reverse Increasing
+9 8 7
+6 5 4
+3 2 1
+int num=9;
+
+for(int i=1;i<=3;i++){
+    for(int j=1;j<=3;j++){
+        System.out.print(num+" ");
+        num--;
+    }
+    System.out.println();
+}
+**************************************************************************
+6. Continuous Column Pattern
+1 4 7
+2 5 8
+3 6 9
+
+Logic
+
+value = i + (j-1)*n
+int n = 3;
+
+for (int i = 1; i <= n; i++) {
+    for (int j = 1; j <= n; j++) {
+        System.out.print(i + (j - 1) * n + " ");
+    }
+    System.out.println();
+}
+
+**************************************************************************
+7. Reverse Columns
+3 2 1
+3 2 1
+3 2 1
+for(int i=1;i<=3;i++){
+    for(int j=3;j>=1;j--){
+        System.out.print(j+" ");
+    }
+    System.out.println();
+}
+**************************************************************************
+8. Reverse Rows
+3 3 3
+2 2 2
+1 1 1
+**************************************************************************
+9. Multiplication Table Square
+1 2 3 4
+2 4 6 8
+3 6 9 12
+4 8 12 16
+System.out.print(i*j+" ");
+10. Addition Matrix
+2 3 4
+3 4 5
+4 5 6
+
+Logic
+
+i + j
+11. Difference Matrix
+0 1 2
+1 0 1
+2 1 0
+
+Logic
+
+Math.abs(i-j)
+12. Checkerboard Numbers
+1 2 1 2
+2 1 2 1
+1 2 1 2
+2 1 2 1
+
+Logic
+
+(i+j)%2
+13. Even Odd Matrix
+2 4 6
+8 10 12
+14 16 18
+
+or
+
+1 3 5
+7 9 11
+13 15 17
+14. Snake Pattern
+1 2 3 4
+8 7 6 5
+9 10 11 12
+16 15 14 13
+15. Spiral Matrix (Most Asked)
+1 2 3 4
+12 13 14 5
+11 16 15 6
+10 9 8 7
+
+Requires four boundaries:
+
+top
+bottom
+left
+right
+16. Concentric Number Square (Very Famous)
+
+For n = 4
+
+4 4 4 4 4 4 4
+4 3 3 3 3 3 4
+4 3 2 2 2 3 4
+4 3 2 1 2 3 4
+4 3 2 2 2 3 4
+4 3 3 3 3 3 4
+4 4 4 4 4 4 4
+
+(HackerRank "Print the Pattern")
+
+17. X Pattern Using Numbers
+1 0 0 1
+0 1 1 0
+0 1 1 0
+1 0 0 1
+18. Diagonal Numbers
+1 0 0 0
+0 2 0 0
+0 0 3 0
+0 0 0 4
+19. Both Diagonals
+1 0 0 4
+0 2 3 0
+0 2 3 0
+1 0 0 4
+20. Border Numbers
+1 1 1 1
+1 0 0 1
+1 0 0 1
+1 1 1 1
+21. Pascal Square Style
+1 1 1 1
+1 2 3 4
+1 3 6 10
+1 4 10 20
+
+22. Floyd's Square Variant
+1 2 3 4
+5 6 7 8
+9 10 11 12
+13 14 15 16
+23. Magic Square Generation (Advanced)
+
+**************************************************************************
+
+
+Common interview topic for experienced candidates.
+**************************************************************************
+
+
+24. Latin Square
+1 2 3 4
+2 3 4 1
+3 4 1 2
+4 1 2 3
+
+**************************************************************************
